@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "SourceBox",
+  "version": "1.0.0",
+  "description": "Collect sources, highlights and notes, with APA, MLA and Chicago citations that never invent missing details.",
+  "minimum_chrome_version": "123",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "Save to SourceBox", "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_ui": { "page": "library.html", "open_in_tab": true },
+  "permissions": ["activeTab", "scripting", "contextMenus", "unlimitedStorage"],
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+B" } },
+    "save-page": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "Save this page, or the selected text" }
+  },
+  "content_security_policy": { "extension_pages": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'" }
+}
