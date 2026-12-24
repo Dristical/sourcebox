@@ -1,5 +1,8 @@
 import { z } from 'zod';
 
+// Zod speeds itself up with generated code. The content security policy forbids that, so it should not try.
+z.config({ jitless: true });
+
 const id = z.string().min(1).max(64);
 const timestamp = z.number().int().nonnegative();
 const line = (max = 500) => z.string().trim().max(max);
