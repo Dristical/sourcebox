@@ -1,0 +1,6 @@
+.page-popup { width: 348px; background: var(--surface); }
+.popup { display: grid; gap: 14px; padding: 16px 18px 8px; }
+.popup h1 { font-size: 20px; }
+.popup footer { border-top: 1px solid var(--line); margin: 0 -10px; padding-top: 8px; }
+.popup textarea { max-height: 130px; }
+blockquote { margin: 0; padding: 8px 12px; max-height: 120px; overflow-y: auto; background: var(--accent-soft); border-radius: 7px; overflow-wrap: anywhere; }
